@@ -3,7 +3,7 @@
 const CONFIG = {
   // Número de WhatsApp con código de país, sin "+" ni espacios. Ej.: '5491122334455'.
   // Mientras esté vacío, los botones de WhatsApp abren la app para elegir el contacto.
-  whatsapp: '',
+  whatsapp: '5491158966443',
 };
 
 const waUrl = (text = '') =>
