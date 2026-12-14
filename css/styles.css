@@ -627,6 +627,40 @@ h1 em, h2 em { font-style: normal; color: var(--blue); }
 .flow-core .flow-icon { background: rgba(24, 106, 224, 0.35); color: #a9cbff; }
 .flow-core .flow-meta { color: var(--sky); border-top-color: var(--navy-line); }
 
+/* planes */
+.plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: stretch; }
+.plan {
+  display: flex; flex-direction: column; gap: 14px;
+  padding: 30px 26px;
+  border-radius: var(--radius-lg);
+  background: var(--white);
+  border: 1px solid var(--line);
+}
+.plan-level {
+  align-self: flex-start;
+  padding: 6px 14px; border-radius: 999px;
+  background: rgba(24, 106, 224, 0.1); color: var(--blue);
+  font-family: var(--font-display); font-weight: 600; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase;
+}
+.plan h3 { font-size: 1.35rem; }
+.plan-lead { color: var(--ink-muted); }
+.plan-list { list-style: none; display: flex; flex-direction: column; gap: 10px; margin: 4px 0; padding: 0; }
+.plan-list li { display: flex; gap: 10px; align-items: flex-start; }
+.plan-list .icon { flex: none; width: 18px; height: 18px; margin-top: 3px; color: var(--blue); }
+.plan-note { margin-top: auto; padding-top: 12px; border-top: 1px dashed var(--line); font-size: 0.9rem; color: var(--ink-muted); }
+.plan .btn { margin-top: 6px; }
+.plan-featured { background: var(--navy); border-color: var(--navy); color: var(--on-navy); box-shadow: 0 24px 48px -28px rgba(11, 19, 48, 0.6); }
+.plan-featured .plan-level { background: rgba(24, 106, 224, 0.35); color: #a9cbff; }
+.plan-featured .plan-lead, .plan-featured .plan-note { color: var(--on-navy-muted); }
+.plan-featured .plan-note { border-top-color: var(--navy-line); }
+.plan-featured .plan-list .icon { color: var(--sky); }
+.plans-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 32px; margin-top: 32px; }
+.plans-foot p { max-width: 46em; color: var(--ink-muted); }
+.plans-foot strong { color: var(--ink); }
+.plans-link { display: inline-flex; align-items: center; gap: 8px; color: var(--blue); font-weight: 600; }
+.plans-link .icon { width: 1.1em; height: 1.1em; }
+@media (max-width: 960px) { .plans { grid-template-columns: 1fr; max-width: 560px; } }
+
 /* marcas */
 .brands-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 16px; }
 .brands { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }

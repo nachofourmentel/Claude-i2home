@@ -652,3 +652,18 @@ copyBtn.addEventListener('click', async () => {
   }
   setTimeout(() => (label.textContent = 'Copiar mensaje'), 2500);
 });
+
+/* ---------- Planes: el botón de cada plan completa el formulario ---------- */
+document.querySelectorAll('[data-plan]').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const f = document.getElementById('form');
+    if (!f) return;
+    const plan = btn.dataset.plan;
+    const actual = f.elements.mensaje.value.trim();
+    if (!/^Me interesa el plan /.test(actual) || actual === '') {
+      f.elements.mensaje.value = `Me interesa el plan ${plan}.` + (actual && !/^Me interesa el plan /.test(actual) ? `\n${actual}` : '');
+    } else {
+      f.elements.mensaje.value = actual.replace(/^Me interesa el plan [^.]+\./, `Me interesa el plan ${plan}.`);
+    }
+  });
+});
